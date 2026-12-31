@@ -7,6 +7,14 @@
 > **平台支持**：目前仅支持 Windows 10/11（`v0.1.0`）。  
 > **安全提示**：API Key 与 GitHub Token 仅保存在本机 `%APPDATA%\envstash\local-settings.json`（不会推到 Git）。同步清单与配置请务必使用**私有** Git 仓库，详情见 [SECURITY.md](./SECURITY.md)。
 
+## 界面预览
+
+| 工作台 | 扫描与勾选 |
+| :---: | :---: |
+| ![工作台](./docs/screenshots/overview-zh.png) | ![扫描与勾选](./docs/screenshots/scan-zh.png) |
+
+![来源解析与 AI 补全](./docs/screenshots/resolve.png)
+
 ## 核心特性
 
 - **多维度扫描**

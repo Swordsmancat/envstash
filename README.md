@@ -7,6 +7,14 @@
 > **Platform**: Windows 10/11 only (`v0.1.0`).  
 > **Security Note**: API keys and GitHub tokens stay locally in `%APPDATA%\envstash\local-settings.json` (never pushed to Git). Always use a **private** Git repository for your sync manifests and dotfiles. See [SECURITY.md](./SECURITY.md) for details.
 
+## Screenshots
+
+| Overview | Scan & Select |
+| :---: | :---: |
+| ![Overview](./docs/screenshots/overview.png) | ![Scan & Select](./docs/screenshots/scan.png) |
+
+![Source Resolution & AI Fallback](./docs/screenshots/resolve.png)
+
 ## Features
 
 - **Multi-Source Scanning**
